@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu Experiment</title>
+
+    <style>
+        /* General page styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #222;
+            background-color: #f4f6f8;
+        }
+
+        /* BLOCK: header and sections take up the available width */
+        header {
+            display: block;
+            padding: 24px;
+            color: white;
+            background-color: #243b55;
+        }
+
+        /* INLINE: span stays within the line of text */
+        .highlight {
+            color: #ffd166;
+            font-weight: bold;
+        }
+
+        /* FLOAT: each link is moved to the left, beside the others */
+        nav {
+            padding: 10px 24px;
+            background-color: #386a8f;
+        }
+
+        nav a {
+            float: left;
+            margin-right: 10px;
+            padding: 10px 14px;
+            color: white;
+            text-decoration: none;
+            background-color: #243b55;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: #15283d;
+        }
+
+        /* CLEAR: makes the navigation contain its floated links */
+        .clearfix::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        /* BLOCK: a section starts on a new line and fills its container */
+        main {
+            display: block;
+            max-width: 800px;
+            margin: 24px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 20px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 6px;
+        }
+
+        /* INLINE-BLOCK: items sit on one line but accept width and padding */
+        .example-item {
+            display: inline-block;
+            width: 120px;
+            margin: 5px;
+            padding: 12px;
+            text-align: center;
+            color: white;
+            background-color: #386a8f;
+            border-radius: 4px;
+        }
+
+        footer {
+            padding: 16px;
+            text-align: center;
+            color: white;
+            background-color: #243b55;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Navigation Menu Experiment</h1>
+        <p>
+            This page demonstrates
+            <span class="highlight">block, inline, inline-block, float, and clear</span>.
+        </p>
+    </header>
+
+    <nav class="clearfix" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#display">Display Types</a>
+        <a href="#float-clear">Float and Clear</a>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h2>Welcome</h2>
+            <p>
+                Use the navigation links above to move between sections.
+                The highlighted words in the introduction use an inline
+                <code>&lt;span&gt;</code> element.
+            </p>
+        </section>
+
+        <section id="display">
+            <h2>Inline-block examples</h2>
+            <p>These boxes stay beside each other while keeping their own width and padding:</p>
+
+            <div class="example-item">Item 1</div>
+            <div class="example-item">Item 2</div>
+            <div class="example-item">Item 3</div>
+        </section>
+
+        <section id="float-clear">
+            <h2>Float and clear</h2>
+            <p>
+                The navigation links are floated to the left. The
+                <code>clearfix</code> class clears those floats so the navigation
+                bar keeps the correct height and the content below starts underneath it.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML and CSS layout demonstration</p>
+    </footer>
+</body>
+</html>
