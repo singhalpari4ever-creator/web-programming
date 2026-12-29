@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 18</title>
+  <style>
+    header, footer { background: #1a237e; color: white; text-align: center; padding: 10px; }
+    main { width: 500px; margin: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid gray; padding: 6px; }
+  </style>
+</head>
+<body>
+  <header><h1>ABC College Admission 2026</h1></header>
+  <main>
+    <h2>Courses and Fees</h2>
+    <table>
+      <caption>Available Courses</caption>
+      <tr><th>Course</th><th>Seats</th><th>Fees</th></tr>
+      <tr><td>B.Tech CSE</td><td>120</td><td>&#8377;90,000</td></tr>
+      <tr><td>BCA</td><td>60</td><td>&#8377;45,000</td></tr>
+    </table>
+    <form method="post" action="submit.php">
+      <fieldset>
+        <legend>Application Form</legend>
+        <p><label for="name">Name:</label><br><input type="text" id="name" name="name" required></p>
+        <p><label for="email">Email:</label><br><input type="email" id="email" name="email" required></p>
+        <p><label for="course">Course:</label><br>
+          <select id="course" name="course"><option>B.Tech CSE</option><option>BCA</option></select></p>
+        <p><label for="st">Statement:</label><br><textarea id="st" name="statement" rows="3" cols="50"></textarea></p>
+        <input type="submit" value="Apply">
+      </fieldset>
+    </form>
+  </main>
+</body>
+</html>
