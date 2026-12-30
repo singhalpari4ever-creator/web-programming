@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 9</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px lightgray;
+        }
+        .card img {
+            width: 100%;
+            height: 120px;
+        }
+        /* Tablet */
+        @media (max-width: 1024px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        /* Mobile */
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <h2>Responsive Product Grid</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='120'><rect width='200' height='120' fill='%23198754'/><text x='100' y='68' font-size='24' fill='white' text-anchor='middle'>T-Shirt</text></svg>" alt="T-Shirt">
+            <h3>T-Shirt</h3>
+            <p>High-quality cotton.</p>
+            <b>&#8377;499</b>
+        </div>
+        <div class="card">
+            <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='120'><rect width='200' height='120' fill='%230d6efd'/><text x='100' y='68' font-size='24' fill='white' text-anchor='middle'>Backpack</text></svg>" alt="Backpack">
+            <h3>Backpack</h3>
+            <p>Durable for daily use.</p>
+            <b>&#8377;799</b>
+        </div>
+        <div class="card">
+            <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='120'><rect width='200' height='120' fill='%23dc3545'/><text x='100' y='68' font-size='24' fill='white' text-anchor='middle'>Shoes</text></svg>" alt="Shoes">
+            <h3>Shoes</h3>
+            <p>Lightweight and comfortable.</p>
+            <b>&#8377;1,299</b>
+        </div>
+        <div class="card">
+            <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='120'><rect width='200' height='120' fill='%236f42c1'/><text x='100' y='68' font-size='24' fill='white' text-anchor='middle'>Watch</text></svg>" alt="Watch">
+            <h3>Watch</h3>
+            <p>Trendy premium design.</p>
+            <b>&#8377;999</b>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Made by 𝑯𝒆𝒓𝒐&lt;/&gt;. All rights reserved.</p>
+    </footer>
+</body>
+</html>
