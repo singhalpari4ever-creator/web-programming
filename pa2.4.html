@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta chaame="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORTrset="UTF-8" />
+  <meta nHSTAR</title>
+  <style>
+    /* Basic reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #dce7e8;
+      color: #4f5d66;
+      padding: 32px 24px;
+    }
+
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Top page title */
+    .page-header {
+      margin-bottom: 18px;
+    }
+
+    .page-header h1 {
+      font-size: 20px;
+      letter-spacing: 1px;
+      color: #5b6d75;
+    }
+
+    .page-header p {
+      font-size: 13px;
+      color: #7d8e96;
+      margin-top: 4px;
+    }
+
+    /* Navigation bar */
+    .navbar {
+      background-color: #8d868c;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+
+    .brand {
+      font-size: 15px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #f3f1f3;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 36px;
+      padding: 16px 8px;
+    }
+
+    .hero-text {
+      max-width: 480px;
+    }
+
+    .hero-text h2 {
+      font-size: 32px;
+      font-weight: 600;
+      color: #55656e;
+      margin-bottom: 12px;
+    }
+
+    .hero-text p {
+      font-size: 14px;
+      color: #7a8b94;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #8f96a3;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      padding: 12px 20px;
+      border-radius: 6px;
+    }
+
+    .btn:hover {
+      background-color: #79808d;
+    }
+
+    /* Placeholder image card */
+    .hero-image {
+      width: 260px;
+      height: 220px;
+      background-color: #c8d3d4;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Simple mountain SVG placeholder */
+    .mountain-placeholder {
+      width: 150px;
+      height: 150px;
+      background-color: #aeb8b8;
+      border-radius: 50%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mountain-placeholder::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      border-left: 72px solid transparent;
+      border-right: 72px solid transparent;
+      border-bottom: 92px solid #96a0a1;
+    }
+
+    /* Responsive stacking on small screens */
+    @media (max-width: 700px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .hero {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-image {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <h1>NORTHSTAR</h1>
+      <p>Explore the world &middot; Travel &amp; Lifestyle</p>
+    </header>
+
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="#">NORTHSTAR</a>
+      <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#destinations">DESTINATIONS</a></li>
+        <li><a href="#journal">JOURNAL</a></li>
+        <li><a href="#about">ABOUT</a></li>
+      </ul>
+    </nav>
+
+    <main class="hero" id="home">
+      <div class="hero-text">
+        <h2>Find your next adventure</h2>
+        <p>Discover places, stories and experiences</p>
+        <a class="btn" href="#destinations">EXPLORE NOW</a>
+      </div>
+
+      <div class="hero-image" aria-label="Mountain placeholder">
+        <div class="mountain-placeholder"></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
